@@ -9,11 +9,15 @@ I build production LLM systems: document AI, retrieval-augmented generation and 
 - ☁️ Microsoft Certified: **Azure Solutions Architect Expert**, **DevOps Engineer Expert**, **Azure Administrator Associate**
 - 📫 [LinkedIn](https://www.linkedin.com/in/sonaly-ganapathy-4007a7230) · iamsonaly@gmail.com
 
-## 🚀 Featured project
+## 🚀 Featured projects
 
 ### [DocuMind](https://github.com/SonalyGanapathy/documind): agentic RAG over your documents
 Upload PDFs, scans or images and ask questions. A LangGraph agent grades retrieved passages, rewrites queries, answers with page citations and verifies every claim before responding.
 `LangGraph` `FastAPI` `PostgreSQL + pgvector` `Redis` `Tesseract OCR` `Docker` `GitHub Actions`
+
+### [JobFit Agent](https://github.com/SonalyGanapathy/jobfit-agent): multi-agent resume and job matcher
+Five LangGraph agents score resume-to-job fit, find skill gaps, tailor resume bullets, prepare interview questions and build a learning plan. A guardrail blocks invented skills. Runs free on a local LLM.
+`LangGraph` `Ollama` `FastAPI` `MCP` `Streamlit` `Docker` `GitHub Actions`
 
 ## 🛠️ Tech stack
 
