@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/banner.svg?v=3" width="100%" alt="Sonaly Ganapathy, GenAI Application Engineer, Chennai, India" />
+  <img src="assets/banner.svg?v=4" width="100%" alt="Sonaly Ganapathy, GenAI Application Engineer, Chennai, India" />
 </p>
 
 <p align="center">
@@ -13,17 +13,18 @@
 
 ## 🌿 Hello, world
 
-I build **production LLM systems**: document AI, retrieval-augmented generation and agent workflows, on top of solid Python APIs.
-4+ years of backend engineering, 3+ years shipping LLM features that real clients use every day.
+I'm a **Python Full Stack Developer** with 4+ years of experience building **FastAPI / Django backends**, **React front ends** and **production GenAI features** that real clients use every day.
 
 ```python
 class Sonaly:
-    role        = "Python Backend Developer & GenAI Engineer"
+    role        = "Python Full Stack Developer & GenAI Application Engineer"
     based_in    = "Chennai, India 🇮🇳"
     works_at    = "Process Fusion"
-    builds      = ["document AI", "RAG", "agentic workflows", "FastAPI backends"]
+    frontend    = ["React", "JavaScript", "HTML5", "CSS3"]
+    backend     = ["FastAPI", "Django", "DRF", "PostgreSQL", "Redis"]
+    genai       = ["OpenAI GPT-4 / 4o mini", "LangChain", "LangGraph"]
     believes    = "AI should be validated, measured and safe to rely on"
-    open_to     = "GenAI engineering roles"
+    open_to     = "Full stack & GenAI engineering roles"
 ```
 
 <br />
@@ -31,20 +32,22 @@ class Sonaly:
 ## 📈 Impact, in numbers
 
 <p align="center">
-  <img src="assets/impact.svg?v=3" width="100%" alt="10,000+ invoices a month, coverage 50 to 96 percent, 18 go-lives, 3 Microsoft certifications" />
+  <img src="assets/impact.svg?v=4" width="100%" alt="10,000+ invoices a month, coverage 50 to 96 percent, 18 go-lives, 3 Microsoft certifications" />
 </p>
 
 <br />
 
 ## 🧾 Flagship work: CapturePoint
 
-An LLM pipeline that reads invoices for **6 clients**, with OCR, GPT-4o, LangGraph and RAG behind it. Anything the model isn't sure about goes to a person, so a guess never reaches the books.
+An OpenAI-based pipeline I built at **Process Fusion**, used by **6 clients**. FastAPI services take OCR output, GPT-4 / GPT-4o mini extract the fields into structured JSON, and Pydantic plus business rules validate it. Anything uncertain goes to a person, so a guess never reaches the books.
 
 <p align="center">
-  <img src="assets/pipeline.svg?v=3" width="100%" alt="Invoice PDF to OCR to GPT-4o mini to Pydantic validation, then auto-post or human review" />
+  <img src="assets/pipeline.svg?v=4" width="100%" alt="Invoice PDF to OCR to GPT-4o mini to Pydantic validation, then auto-post or human review" />
 </p>
 
-I also co-built an **AI test-generation tool**: a LangGraph agent that writes Pytest cases, runs them and repairs the failing ones, taking code coverage from **50% to 96%**.
+On the full stack side, I delivered **18 customer implementations** end to end: approval rules, workflow logic, exports and **React components** (reusable UI, forms, tables, API integrations).
+
+I also co-built an **AI test-generation tool**: LangChain + LangGraph workflows that write Pytest cases and repair the failing ones, about 300 tests that took code coverage from **50% to 96%**.
 
 <br />
 
@@ -86,21 +89,21 @@ I also co-built an **AI test-generation tool**: a LangGraph agent that writes Py
 ## 🛠️ Toolbox
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,fastapi,django,react,postgres,redis,docker,azure,githubactions,git&theme=light&perline=10" alt="Python, FastAPI, Django, React, PostgreSQL, Redis, Docker, Azure, GitHub Actions, Git" />
+  <img src="https://skillicons.dev/icons?i=python,js,react,html,css,fastapi,django,postgres,redis,docker,azure,git,github&theme=light&perline=13" alt="Python, JavaScript, React, HTML, CSS, FastAPI, Django, PostgreSQL, Redis, Docker, Azure, Git, GitHub" />
 </p>
 
 <p align="center">
   <img src="https://img.shields.io/badge/OpenAI_API-1E2A1D?style=for-the-badge&logo=openai&logoColor=white" alt="OpenAI API" />
   <img src="https://img.shields.io/badge/LangChain-4E6B4B?style=for-the-badge&logo=langchain&logoColor=white" alt="LangChain" />
   <img src="https://img.shields.io/badge/LangGraph-789575?style=for-the-badge" alt="LangGraph" />
-  <img src="https://img.shields.io/badge/RAG-9FB59A?style=for-the-badge" alt="RAG" />
+  <img src="https://img.shields.io/badge/SQLAlchemy-9FB59A?style=for-the-badge&logo=sqlalchemy&logoColor=white" alt="SQLAlchemy" />
   <img src="https://img.shields.io/badge/Pydantic-4E6B4B?style=for-the-badge&logo=pydantic&logoColor=white" alt="Pydantic" />
   <img src="https://img.shields.io/badge/PyTest-1E2A1D?style=for-the-badge&logo=pytest&logoColor=white" alt="PyTest" />
 </p>
 
-| 🧠 Generative AI | ⚙️ Backend | 📄 Document AI | ☁️ Cloud & DevOps |
+| 🎨 Frontend | ⚙️ Backend | 🧠 GenAI & Document AI | 🧪 Testing & DevOps |
 |---|---|---|---|
-| OpenAI · LangChain · LangGraph · RAG · agents · prompt engineering · vector DBs | Python · FastAPI · REST · PostgreSQL · Redis · PyTest | OCR · LLM data extraction · human-in-the-loop validation | Azure (Blob, Key Vault, AI Search) · Docker · CI/CD · Git |
+| React · JavaScript · HTML5 · CSS3 | Python · FastAPI · Django · DRF · Pydantic · SQLAlchemy · REST · PostgreSQL · Redis | OpenAI API (GPT-4, GPT-4o mini) · LangChain · LangGraph · prompt engineering · structured JSON extraction · OCR · human-in-the-loop review | Pytest · code coverage · Git · GitHub · Docker · Azure |
 
 <br />
 
