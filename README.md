@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/banner.svg" width="100%" alt="Sonaly Ganapathy, GenAI Application Engineer, Chennai, India" />
+  <img src="assets/banner.svg?v=3" width="100%" alt="Sonaly Ganapathy, GenAI Application Engineer, Chennai, India" />
 </p>
 
 <p align="center">
@@ -31,7 +31,7 @@ class Sonaly:
 ## 📈 Impact, in numbers
 
 <p align="center">
-  <img src="assets/impact.svg" width="100%" alt="10,000+ invoices a month, coverage 50 to 96 percent, 18 go-lives, 3 Microsoft certifications" />
+  <img src="assets/impact.svg?v=3" width="100%" alt="10,000+ invoices a month, coverage 50 to 96 percent, 18 go-lives, 3 Microsoft certifications" />
 </p>
 
 <br />
@@ -41,7 +41,7 @@ class Sonaly:
 An LLM pipeline that reads invoices for **6 clients**, with OCR, GPT-4o, LangGraph and RAG behind it. Anything the model isn't sure about goes to a person, so a guess never reaches the books.
 
 <p align="center">
-  <img src="assets/pipeline.svg" width="100%" alt="Invoice PDF to OCR to GPT-4o mini to Pydantic validation, then auto-post or human review" />
+  <img src="assets/pipeline.svg?v=3" width="100%" alt="Invoice PDF to OCR to GPT-4o mini to Pydantic validation, then auto-post or human review" />
 </p>
 
 I also co-built an **AI test-generation tool**: a LangGraph agent that writes Pytest cases, runs them and repairs the failing ones, taking code coverage from **50% to 96%**.
