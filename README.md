@@ -8,6 +8,7 @@ I build production LLM systems: document AI, retrieval-augmented generation and 
 - 🧪 Co-built an AI test-generation tool that took code coverage from **50% to 96%**
 - ☁️ Microsoft Certified: **Azure Solutions Architect Expert**, **DevOps Engineer Expert**, **Azure Administrator Associate**
 - 📫 [LinkedIn](https://www.linkedin.com/in/sonaly-ganapathy-4007a7230) · iamsonaly@gmail.com
+- 🌐 Portfolio: [sonaly-portfolio.vercel.app](https://sonaly-portfolio.vercel.app)
 
 ## 🚀 Featured projects
 
